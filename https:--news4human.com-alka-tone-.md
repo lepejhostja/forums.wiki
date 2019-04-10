@@ -1,0 +1,3 @@
+Never keep the product in direct daylight hours <a href="https://news4human.com/alka-tone/">Alka Tone</a>  or heat because it may spoil the supplement and the product may additionally additionally lose its effectiveness. Keep the product a ways from the attain of the children because of the fact they will damage it and harm themselves with the useful resource of the use of it. 
+
+[https://news4human.com/alka-tone/](https://news4human.com/alka-tone/)
